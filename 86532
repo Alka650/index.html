@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tasty Bites</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(to right, #0A66C2, #ffffff);
+      color: #333;
+      text-align: center;
+    }
+    header {
+      padding: 50px 20px;
+      color: white;
+    }
+    h1 {
+      font-size: 40px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    p {
+      font-size: 18px;
+      animation: fadeIn 3s ease-in-out;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 16px;
+      border: none;
+      background: gold;
+      cursor: pointer;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    button:hover {
+      transform: scale(1.1);
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍔 Tasty Bites Eatery</h1>
+  <p>Delicious food delivered fast</p>
+  <button onclick="alert('Order coming soon!')">Order Now</button>
+</header>
+
+</body>
+</html>
